@@ -31,6 +31,7 @@ goal: Automate the boring stuff and understand what runs underneath
 |---|---|---|
 | ☀️ [**morning_starter**](https://github.com/obvluuv-spec/morning_starter) | Opens all the apps and websites you need to start your day | Python |
 | 💸 [**alternate-price-alert**](https://github.com/obvluuv-spec/alternate-price-alert) | Price alerts for products on Alternate | Python |
+| 🌡️ [**temp-alert**](https://github.com/obvluuv-spec/temp_alarm.git) | Sends a Discord message when your Raspberry Pi is overheating | Python |
 
 ---
 
