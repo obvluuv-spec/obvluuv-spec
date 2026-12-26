@@ -1,5 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36877331/README.md)
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&text=Hi,%20I'm%20obvluuv&fontSize=48&fontColor=ffffff&animation=fadeIn" alt="Hi, I'm obvluuv" width="100%">
 </p>
